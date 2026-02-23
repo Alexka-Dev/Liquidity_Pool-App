@@ -1,0 +1,12 @@
+# Layout de Foundry
+out/
+cache/
+lib/
+broadcast/
+
+# Logs y variables de entorno
+*.log
+.env
+
+# Dependencias de Node (si usas Hardhat o herramientas extra)
+node_modules/
